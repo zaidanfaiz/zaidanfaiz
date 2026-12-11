@@ -7,7 +7,7 @@
 <br />
 
 <a href="https://github.com/DenverCoder1/readme-typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=900&color=22D3EE&background=00000000&center=true&vCenter=true&repeat=true&width=850&height=65&lines=Turning+ideas+into+working+software;Web+%E2%80%A2+Android+%E2%80%A2+Systems;Build.+Break.+Learn.+Repeat.;Research.+Build.+Test.+Iterate." alt="Animated typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=900&color=22D3EE&background=00000000&center=true&vCenter=true&repeat=true&width=850&height=65&lines=Graphics+%26+Emulation+Engineering;Rust+%E2%80%A2+Vulkan+%E2%80%A2+Android+%E2%80%A2+Windows;Build.+Break.+Debug.+Iterate.;Research.+Recompile.+Test.+Ship." alt="Animated typing introduction" />
 </a>
 
 <p>
@@ -17,14 +17,15 @@
   <a href="https://github.com/zaidanfaiz?tab=followers"><img src="https://img.shields.io/github/followers/zaidanfaiz?style=for-the-badge&label=Followers&color=7c3aed" alt="GitHub followers" /></a>
 </p>
 
-<sub>Based in Indonesia | Developer and technology explorer</sub>
+<sub>Based in Indonesia | Graphics, Emulation &amp; Systems Explorer</sub>
 
 <br /><br />
 
 <a href="#about-me">About</a> •
 <a href="#featured-projects">Projects</a> •
 <a href="#tech-stack">Stack</a> •
-<a href="#github-activity">Activity</a> •
+<a href="#engineering-process">Process</a> •
+<a href="#contribution-history">Activity</a> •
 <a href="#connect">Connect</a>
 
 </div>
@@ -35,7 +36,7 @@
 
 I'm **Muhammad Zaidan Faiz** | also known as **ZFDEV_ID** and **ZDNCH**.
 
-I enjoy turning unusual ideas into experiments, whether that means building web apps, customizing Android interfaces, or digging into emulators and low-level systems. I care about **working prototypes, practical learning, and documenting what actually happens**, including the bugs.
+I enjoy digging into low-level systems, graphics pipelines, and compatibility layers—whether that means translating Xbox GDK/D3D12 workloads to Vulkan on Android, researching static recompilation on Windows, building native Rust + WinUI 3 utilities, or shipping full-stack web apps. I care about **working prototypes, reproducible debugging, and documenting what actually happens**, including the bugs.
 
 <div align="center">
   <img src="./assets/terminal.svg" width="100%" alt="Animated developer terminal displaying my name and interests" />
@@ -45,21 +46,21 @@ I enjoy turning unusual ideas into experiments, whether that means building web 
   <tr>
     <td valign="top" width="50%">
       <b>Exploring</b><br/>
-      Android internals, QEMU virtualization, web platforms, and open-source tooling
+      Xbox GDK / Scarlett compatibility, Vulkan &amp; D3D12 translation, QEMU/EL0 virtualization, and Rust systems tooling
     </td>
     <td valign="top" width="50%">
       <b>How I work</b><br/>
-      Prototype → test → debug → improve → share
+      Prototype → profile → debug → optimize → document
     </td>
   </tr>
   <tr>
     <td valign="top">
       <b>Interests</b><br/>
-      UI engineering, operating systems, automation, and software research
+      Graphics engineering, emulation, WinUI 3 / Android internals, and web platforms
     </td>
     <td valign="top">
       <b>Philosophy</b><br/>
-      Curiosity is useful when it becomes something you can build and test
+      Curiosity is useful when it becomes something you can compile, run, and measure
     </td>
   </tr>
 </table>
@@ -70,41 +71,59 @@ I enjoy turning unusual ideas into experiments, whether that means building web 
 
 ## Featured Projects
 
-These are real projects and experiments from my repositories | some are actively evolving, and some are research prototypes.
+Active repositories and research forks currently on my profile—spanning emulation, graphics translation, desktop/mobile utilities, and web apps.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3><a href="https://github.com/zaidanfaiz/Instagram-LiquidGlass-LSPosed">Instagram Liquid Glass</a></h3>
-<p>An experimental <strong>LSPosed module</strong> exploring a glass-like interface and navigation changes inside Instagram for Android.</p>
-<p><code>Android</code> <code>LSPosed</code> <code>UI Modding</code></p>
-<p><a href="https://github.com/zaidanfaiz/Instagram-LiquidGlass-LSPosed"><img src="https://img.shields.io/badge/View_Repository-22d3ee?style=flat-square&logo=github&logoColor=0b1220" alt="View Instagram Liquid Glass repository" /></a></p>
+<h3><a href="https://github.com/zaidanfaiz/VIXemu">VIXemu</a></h3>
+<p>An <strong>Xbox GDK compatibility layer for Android</strong>: FEXCore runs x86-64 code in-process, HLE answers platform calls natively, and a Vulkan backend consumes the command stream.</p>
+<p><code>Rust</code> <code>FEXCore</code> <code>Vulkan</code> <code>Android</code></p>
+<p><a href="https://github.com/zaidanfaiz/VIXemu"><img src="https://img.shields.io/badge/View_Repository-22d3ee?style=flat-square&logo=github&logoColor=0b1220" alt="View VIXemu repository" /></a></p>
 
 </td>
 <td width="50%" valign="top">
 
-<h3><a href="https://github.com/zaidanfaiz/Qemu-aplication">QEMU Application</a></h3>
-<p>An experimental <strong>native Android frontend for QEMU</strong>, focused on managing virtual machine experiments from an app.</p>
-<p><code>Android</code> <code>QEMU</code> <code>Virtualization</code></p>
-<p><a href="https://github.com/zaidanfaiz/Qemu-aplication"><img src="https://img.shields.io/badge/View_Repository-8b5cf6?style=flat-square&logo=github&logoColor=white" alt="View QEMU Application repository" /></a></p>
+<h3><a href="https://github.com/zaidanfaiz/Xbox2Windows">Xbox2Windows</a></h3>
+<p><strong>Static recompilation research</strong> for Xbox Series X|S (Scarlett) on x64 Windows—covering shader translation, BC7 texture rendering, script-state replay, and D3D12/PE checks.</p>
+<p><code>x64 Windows</code> <code>D3D12</code> <code>Recompilation</code></p>
+<p><a href="https://github.com/zaidanfaiz/Xbox2Windows"><img src="https://img.shields.io/badge/View_Repository-8b5cf6?style=flat-square&logo=github&logoColor=white" alt="View Xbox2Windows repository" /></a></p>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<h3><a href="https://github.com/zaidanfaiz/ios-emulator">iOS Emulator Research</a></h3>
-<p>Exploring <strong>iOS userspace boot paths under QEMU/ARM64</strong>. A research project | not a finished graphical iOS emulator.</p>
-<p><code>ARM64</code> <code>QEMU</code> <code>Systems Research</code></p>
-<p><a href="https://github.com/zaidanfaiz/ios-emulator"><img src="https://img.shields.io/badge/View_Repository-22d3ee?style=flat-square&logo=github&logoColor=0b1220" alt="View iOS Emulator repository" /></a></p>
+<h3><a href="https://github.com/zaidanfaiz/victory-IGPU">victory-IGPU</a></h3>
+<p>A <strong>VIctory fork</strong> engineered to run without hardware mesh shaders (tested on RX 580 8 GB), bundled with the Old Wolf launcher.</p>
+<p><code>GPU Compat</code> <code>No Mesh Shaders</code> <code>Windows</code></p>
+<p><a href="https://github.com/zaidanfaiz/victory-IGPU"><img src="https://img.shields.io/badge/View_Repository-22d3ee?style=flat-square&logo=github&logoColor=0b1220" alt="View victory-IGPU repository" /></a></p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/zaidanfaiz/asoft-ios-android">asoft-ios-android</a></h3>
+<p>Running real <strong>iOS inside an Android app</strong> on a stock, locked phone using <code>qemu-sptm</code>, a native ARMv8.2 EL0 engine, and Metal-to-Vulkan translation.</p>
+<p><code>QEMU</code> <code>ARM64 EL0</code> <code>Turnip / Vulkan</code></p>
+<p><a href="https://github.com/zaidanfaiz/asoft-ios-android"><img src="https://img.shields.io/badge/View_Repository-8b5cf6?style=flat-square&logo=github&logoColor=white" alt="View asoft-ios-android repository" /></a></p>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/zaidanfaiz/backup-android">Android Backup</a></h3>
+<p>A <strong>Windows-native Android backup utility</strong> pairing a Fluent WinUI 3 dashboard with a Rust ADB, backup, and recovery engine.</p>
+<p><code>Rust</code> <code>WinUI 3</code> <code>ADB</code> <code>Windows 11</code></p>
+<p><a href="https://github.com/zaidanfaiz/backup-android"><img src="https://img.shields.io/badge/View_Repository-22d3ee?style=flat-square&logo=github&logoColor=0b1220" alt="View Android Backup repository" /></a></p>
 
 </td>
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/zaidanfaiz/cbt-project">ZDNCH Belajar CBT</a></h3>
-<p>A web-based <strong>computer-based test and learning platform</strong>, with practice features, explanations, and question management.</p>
-<p><code>Node.js</code> <code>Express</code> <code>PostgreSQL</code></p>
+<p>A web-based <strong>computer-based test and learning platform</strong> featuring practice modes, explanations, and question management.</p>
+<p><code>JavaScript</code> <code>Node.js</code> <code>Express</code> <code>PostgreSQL</code></p>
 <p><a href="https://github.com/zaidanfaiz/cbt-project"><img src="https://img.shields.io/badge/View_Repository-8b5cf6?style=flat-square&logo=github&logoColor=white" alt="View CBT Project repository" /></a></p>
 
 </td>
@@ -114,7 +133,7 @@ These are real projects and experiments from my repositories | some are actively
 
 <h3><a href="https://github.com/zaidanfaiz/artikel">Zaidan Journal</a></h3>
 <p>A Markdown-powered tech journal for tutorials, engineering notes, and experiments published using GitHub Pages.</p>
-<p><code>Markdown</code> <code>JavaScript</code> <code>GitHub Pages</code></p>
+<p><code>HTML</code> <code>Markdown</code> <code>JavaScript</code> <code>GitHub Pages</code></p>
 <p><a href="https://github.com/zaidanfaiz/artikel"><img src="https://img.shields.io/badge/View_Repository-22d3ee?style=flat-square&logo=github&logoColor=0b1220" alt="View Zaidan Journal repository" /></a></p>
 
 </td>
@@ -131,17 +150,18 @@ These are real projects and experiments from my repositories | some are actively
 
 **Languages & frameworks**
 
-<img src="https://skillicons.dev/icons?i=js,ts,python,java,kotlin,react,nextjs,nodejs,html,css&perline=10" alt="JavaScript, TypeScript, Python, Java, Kotlin, React, Next.js, Node.js, HTML and CSS icons" />
+<img src="https://skillicons.dev/icons?i=rust,c,cpp,js,ts,python,java,kotlin,nodejs,html,css&perline=11" alt="Rust, C, C++, JavaScript, TypeScript, Python, Java, Kotlin, Node.js, HTML and CSS icons" />
 
 **Platforms & tools**
 
-<img src="https://skillicons.dev/icons?i=androidstudio,linux,git,github,githubactions,vscode,postgres,docker,bash&perline=9" alt="Android Studio, Linux, Git, GitHub, GitHub Actions, VS Code, PostgreSQL, Docker and Bash icons" />
+<img src="https://skillicons.dev/icons?i=androidstudio,windows,linux,git,github,githubactions,vscode,postgres,docker,bash&perline=10" alt="Android Studio, Windows, Linux, Git, GitHub, GitHub Actions, VS Code, PostgreSQL, Docker and Bash icons" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/QEMU-Virtualization-7C3AED?style=for-the-badge" alt="QEMU virtualization"/>
-<img src="https://img.shields.io/badge/LSPosed-Android_Modules-06B6D4?style=for-the-badge" alt="LSPosed Android modules"/>
-<img src="https://img.shields.io/badge/Open_Source-Experimentation-0F766E?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Open source experimentation"/>
+<img src="https://img.shields.io/badge/Vulkan-Graphics_API-AC162C?style=for-the-badge&logo=vulkan&logoColor=white" alt="Vulkan Graphics API"/>
+<img src="https://img.shields.io/badge/Direct3D_12-Graphics-0078D4?style=for-the-badge" alt="Direct3D 12"/>
+<img src="https://img.shields.io/badge/WinUI_3-Windows_Native-0067C0?style=for-the-badge" alt="WinUI 3"/>
+<img src="https://img.shields.io/badge/QEMU_%2B_FEXCore-Emulation-7C3AED?style=for-the-badge" alt="QEMU and FEXCore Emulation"/>
 
 </div>
 
@@ -151,7 +171,7 @@ These are real projects and experiments from my repositories | some are actively
   <img src="./assets/workflow.svg" width="100%" alt="Animated development process from research to iteration" />
 </div>
 
-My work spans UI engineering, Android tooling, and virtualization. I focus on reproducible experiments and documenting actual results instead of showcasing unverified metrics.
+My work spans graphics translation, compatibility layers, native desktop/Android tooling, and web platforms. I focus on reproducible experiments and documenting actual results instead of showcasing unverified metrics.
 
 **[Explore my public repositories](https://github.com/zaidanfaiz?tab=repositories)**
 
@@ -170,14 +190,14 @@ My work spans UI engineering, Android tooling, and virtualization. I focus on re
 
 <div align="center">
 
-Interested in code, mobile experimentation, emulation, or collaborating on something new?
+Interested in graphics engineering, emulation, low-level tooling, or collaborating on something new?
 
 <a href="https://github.com/zaidanfaiz"><img src="https://img.shields.io/badge/GitHub-Follow-111827?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" /></a>
 <a href="https://www.instagram.com/zfaiiiz_/"><img src="https://img.shields.io/badge/Instagram-Connect-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Connect on Instagram" /></a>
 
 <br /><br />
 
-**Code. Game. Create.**
+**Code. Debug. Create.**
 
 <sub>Build things. Learn deeply. Keep experimenting.</sub>
 
